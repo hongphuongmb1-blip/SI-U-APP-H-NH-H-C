@@ -1,0 +1,8 @@
+{
+  "name": "CÔ PHƯỢNG: SIÊU APP VẼ HÌNH HỌC THÔNG MINH - VVIP",
+  "description": "Ứng dụng giải toán và vẽ hình học thông minh tích hợp AI dành cho giáo dục.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
